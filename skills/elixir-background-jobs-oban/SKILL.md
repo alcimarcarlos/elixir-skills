@@ -5,4 +5,4 @@ description: Oban background jobs, retries, and idempotency. Use when the projec
 
 # Oban Jobs
 
-Use only if `oban` is in `mix.exs`. FilaPass does not currently depend on Oban. Do not add it unless asked. Jobs must be idempotent, with explicit queue, attempts, and uniqueness when needed.
+Use only if `oban` is in `mix.exs`. Do not add it unless asked. Jobs must be idempotent, with explicit queue, attempts, and uniqueness when needed.

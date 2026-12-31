@@ -5,4 +5,4 @@ description: Phoenix LiveView UI, assigns, streams, and LiveView tests. Use when
 
 # LiveView
 
-Use only if the app already has LiveView. FilaPass frontends are Nuxt, not LiveView. Do not introduce LiveView into an API-only Phoenix app.
+Use only if the app already has LiveView. Do not introduce LiveView into an API-only Phoenix app.

@@ -5,4 +5,4 @@ description: Delivery contract for new Phoenix API slices, including context, sc
 
 # Elixir Delivery Contract
 
-Deliver context functions, schema/changeset if needed, controller/JSON, OpenAPI update when required, and ExUnit coverage. Follow the repo layout. Do not add LiveView or Ash unless present.
+Deliver context functions, schema/changeset if needed, controller/JSON, OpenAPI update via `openapi-contract` when required, and ExUnit coverage. Follow the repo layout. Do not add LiveView or Ash unless present.

@@ -5,7 +5,7 @@ description: Elixir Mix and OTP structure, supervision, and runtime config. Use 
 
 # Elixir Core
 
-FilaPass API is Elixir 1.16, Phoenix 1.8, Bandit, Ecto, MyXQL, and Redix. Confirm `mix.exs` before adding OTP patterns.
+Confirm Elixir, Phoenix, adapter, and database libraries in `mix.exs` before adding OTP patterns.
 
 1. Follow the existing supervision tree and context boundaries.
 2. Add processes only for real concurrency or ownership. Prefer functions and contexts for request work.

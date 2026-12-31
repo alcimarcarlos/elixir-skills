@@ -1,6 +1,6 @@
 # Elixir Skills
 
-Skills for Phoenix APIs. FilaPass uses Elixir 1.16, Phoenix 1.8, MySQL, and Redis.
+Skills for Phoenix APIs. Detect versions and libraries from the target app.
 
 Canonical source: `skills/<name>/SKILL.md`. Optional detail: `reference.md`.
 

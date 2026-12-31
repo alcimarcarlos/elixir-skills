@@ -5,4 +5,4 @@ description: Nx numerical Elixir pipelines. Use when the project already depends
 
 # Nx
 
-Use only if Nx or related libs are in `mix.exs`. Do not add ML stacks to FilaPass unless asked.
+Use only if Nx or related libs are in `mix.exs`. Do not add an ML stack unless asked.
